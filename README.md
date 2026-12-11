@@ -161,11 +161,6 @@ Unsupervised multi-genre music generation. Fine-tuning with RLHF improved genera
  
 ---
  
-## 📈 Activity
- 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Fardin808&background=0f172a&border=0f172a&ring=14b8a6&fire=f59e0b&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=5eead4&sideLabels=5eead4&dates=94a3b8&stroke=334155" />
-</p>
  
 <p align="center">
   <sub>Thanks for stopping by · <a href="https://hasnatfardin.vercel.app">hasnatfardin.vercel.app</a></sub>
